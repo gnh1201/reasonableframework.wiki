@@ -12,10 +12,15 @@ File: /storage/sqlx/gentleman.sqlx
 File: /helper/gentleman.dbt.php
 
 > function foo() {
->      $bind = array("aname" => "coolguy");
+>
+>     $bind = array("aname" => "coolguy");
+>
 >     $sql = get_bind_to_sqlx("gentleman", $bind);
+>
 >     $rows = exec_db_fetch_all($sql, $bind);
+>
 >     return $rows;
+>
 > }
 
 3. use this code
@@ -23,6 +28,7 @@ File: /helper/gentleman.dbt.php
 File: /route/gentleman.php
 
 > loadHelper("gentleman.dbt");
+>
 > var_dump(foo());
 
 4. check result
