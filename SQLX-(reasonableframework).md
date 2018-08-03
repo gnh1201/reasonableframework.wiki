@@ -33,4 +33,4 @@ var_dump(foo());
 
 ## 4. check result
 
-connect hxxp://localhost/?route=gentleman in your web browser.
+connect `hxxp://localhost/?route=gentleman` in your web browser.
