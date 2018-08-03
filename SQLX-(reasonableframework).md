@@ -4,8 +4,10 @@ SQLX is file based SQL query.
 
 File: /storage/sqlx/gentleman.sqlx
 
-> select (a.value + b.value) as gentleman
->     from mother a, father b where a.id = b.object_id and a.name = :aname
+'''
+select (a.value + b.value) as gentleman
+     from mother a, father b where a.id = b.object_id and a.name = :aname
+'''
 
 2. write SQLX code
 
