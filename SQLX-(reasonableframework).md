@@ -14,7 +14,7 @@ select (a.value + b.value) as gentleman
 File: /helper/gentleman.dbt.php
 
 ```
-function foo() {
+function coolguy() {
      $bind = array("aname" => "coolguy");
      $sql = get_bind_to_sqlx("gentleman", $bind);
      $rows = exec_db_fetch_all($sql, $bind);
@@ -28,7 +28,7 @@ File: /route/gentleman.php
 
 ```
 loadHelper("gentleman.dbt");
-var_dump(foo());
+var_dump(coolguy());
 ```
 
 ## 4. check result
