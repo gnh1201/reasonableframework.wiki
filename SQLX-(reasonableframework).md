@@ -1,4 +1,4 @@
-SQLX is file based SQL query with `database` module.
+SQLX is file based SQL query with `system/database` module.
 
 ## 1. write query file
 
