@@ -12,7 +12,7 @@ supported.
 ## infinityfree.net
 supported. but, You can not download webpage like `wget` or `curl` because enabling anti-crawling.
 
-## freehosting.io:
+## freehosting.io
 supported. but currently, suspended service introduction website.
 
 ## freehostingeu.com
