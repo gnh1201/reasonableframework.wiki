@@ -3,9 +3,6 @@
 ## 000webhost.com
 supported. but, It have some HTML codes for showing 000webhost logo.
 
-## dothome.co.kr
-supported.
-
 ## freewebhostingarea.com
 supported.
 
@@ -17,3 +14,9 @@ supported. but currently, suspended service introduction website.
 
 ## freehostingeu.com
 incomplete supported. because of PHP-CURL communication blocked.
+
+## dothome.co.kr
+supported.
+
+## woobi.co.kr
+supported.
