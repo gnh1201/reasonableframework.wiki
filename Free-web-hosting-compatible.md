@@ -1,6 +1,6 @@
 # Free web hosting compatible of ReasonableFramework
 
-## 000webhost.com (000webhostapp.com)
+## 000webhost.com
 supported. but, It have some HTML codes for showing 000webhost logo.
 
 ## dothome.co.kr
