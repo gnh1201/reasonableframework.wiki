@@ -5,3 +5,4 @@
 3. freewebhostingarea.com: supported.
 4. infinityfree.net: supported. but, You can not download webpage like wget, curl command because enabling anti-crawling
 5. freehosting.io: supported. but currently, suspended service introduction website.
+6. freehostingeu.com: incomplete supported. because of PHP-CURL communication blocked.
