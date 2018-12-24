@@ -7,7 +7,7 @@ supported. but, It have some HTML codes for showing 000webhost logo.
 supported.
 
 ## infinityfree.net
-supported. but, You can not download webpage like `wget` or `curl` because enabled anti-crawling.
+supported. but, You can not download webpage like `wget` or `curl` because enabled anti-crawling based on javascript redirection.
 
 ## freehosting.io
 supported. but currently, suspended service introduction website.
