@@ -18,6 +18,9 @@ supported incompletely. because of PHP-CURL communication blocked.
 ## freehostingnoads.net
 supported incompletely. because of PHP-CURL communication blocked.
 
+## awardspace.com
+supported incompletely. because of PHP-CURL communication blocked.
+
 ## dothome.co.kr
 supported.
 
