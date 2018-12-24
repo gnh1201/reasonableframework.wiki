@@ -13,7 +13,10 @@ supported. but, You can not download webpage like `wget` or `curl` because enabl
 supported. but currently, suspended service introduction website.
 
 ## freehostingeu.com
-incomplete supported. because of PHP-CURL communication blocked.
+supported incompletely. because of PHP-CURL communication blocked.
+
+## freehostingnoads.net
+supported incompletely. because of PHP-CURL communication blocked.
 
 ## dothome.co.kr
 supported.
