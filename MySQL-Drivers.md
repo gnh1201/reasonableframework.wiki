@@ -1,5 +1,5 @@
 ## List of drivers
-* mysql.pdo: Default driver
+* mysql.pdo: MySQL PDO(PHP Data Objects) driver **(Default)**
 * mysql.imp: MySQLi (MySQL Improved) driver
 * mysql.old: MySQL Traditional (without MySQLi) driver
 * mysql.cmd: MySQL CLI compatibility driver
