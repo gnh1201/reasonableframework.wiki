@@ -1,3 +1,3 @@
-Welcome to the reasonableframework wiki!
+Welcome to the Reasonableframework wiki!
 
-Reasonable Framework is PHP framework for make solid and secure web development.
+ReasonableFramework is RVHM structured PHP framework with common security
