@@ -19,4 +19,4 @@ Compatible of free web hostings
 ReasonableFramework supports compatibility with most PHP-based web hosting plans.
 
 ## 한국어(Korean)
-리즈너블 프레임워크는 국내에서 운용중인 거의 대부분의 PHP 기반 웹 호스팅 상품에 호환될 수 있도록 지원하고 있습니다.
+리즈너블 프레임워크는 국내에서 운용중인 대부분의 PHP 기반 웹 호스팅 상품에 호환될 수 있도록 지원합니다.
